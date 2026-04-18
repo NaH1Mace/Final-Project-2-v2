@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Get Involved — Site Title</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="small-logo">
+    
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" aria-label="Site Title">
+                <img src="Media/logo.png" alt="Site Logo" class ="logo img" />
+            </a>
+
+            <nav class="main-nav" role="navigation" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="programs.html">Programs</a>
+                <a class="active" href="involved.html">Get Involved</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </header>
+    
+     <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Get Involved</h1>
+                <p>Join us and make a difference. Volunteer, donate, or partner with our programs.</p>
+                <a class="btn-primary" href="#opportunities">See Opportunities</a>
+            </div>
+        </section>
+
+        <section id="opportunities" class="container opportunities">
+            <h2>Volunteer Opportunities</h2>
+            <div class="cards">
+                <article class="card" tabindex="0">
+                    <h3>Community Outreach</h3>
+                    <p>Help with local events, distributions, and outreach.</p>
+                    <a class="btn-primary" href="contact.html">Sign Up</a>
+                </article>
+                <article class="card" tabindex="0">
+                    <h3>Program Support</h3>
+                    <p>Assist program staff with logistics and participants.</p>
+                    <a class="btn-primary" href="contact.html">Sign Up</a>
+                </article>
+                <article class="card" tabindex="0">
+                    <h3>Remote Help</h3>
+                    <p>Support from home: mentoring, admin, and content work.</p>
+                    <a class="btn-primary" href="contact.html">Sign Up</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="container callout contact">
+            <h2>Other ways to help</h2>
+            <p>Donate, partner, or spread the word. Every bit helps.</p>
+            <a class="btn-outline" href="donate.html">Donate</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <div class="attribution">
+                <p>&copy; <span id="year"></span> Site Title. Images from Unsplash / Pixabay.</p>
+            </div>
+            <div class="social">
+                <a class="sprite icon icon-1" href="Media/sprite2.jpeg" aria-label="Social 1"></a>
+                <a class="sprite icon icon-2" href="Media/sprite2.jpeg" aria-label="Social 2"></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sign Up — Stop Climate Change</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="small-logo">
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo" aria-label="Site Title">
+                <img src="Media/logo.png" alt="Site Logo" class="logo-img" />
+            </a>
+
+            <nav class="main-nav" role="navigation" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="programs.html">Programs</a>
+                <a href="involved.html">Get Involved</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="container">
+            <h1>Sign Up</h1>
+            <p>Join Stop Climate Change — help local communities and learn sustainable practices.</p>
+
+            <div class="signup-box">
+            <form id="signupForm" onsubmit="return validateForm()" novalidate>
+                <!--  Personal Info --> 
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullName">Full name</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="e.g. Maria Santos" onblur="validateForm()">
+                    <small class="helper">Enter at least 2 characters.</small>
+                    <span class="error" id="errFullName"></span>
+
+                    <label for="birthdate">Birthdate</label>
+                    <input type="date" id="birthdate" name="birthdate" onchange="validateForm()">
+                    <small class="helper">You must be 13 years or older.</small>
+                    <span class="error" id="errBirthdate"></span>
+
+                    <div>
+                        <span>Sex</span>
+                        <div>
+                            <input type="radio" id="sexMale" name="sex" value="male">
+                            <label for="sexMale">Male</label>
+                            <input type="radio" id="sexFemale" name="sex" value="female">
+                            <label for="sexFemale">Female</label>
+                            <input type="radio" id="sexOther" name="sex" value="other">
+                            <label for="sexOther">Other</label>
+                        </div>
+                        <span class="error" id="errSex"></span>
+                    </div>
+                </fieldset>
+
+                <!-- Account details -->
+                <fieldset>
+                    <legend>Account Details</legend>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" onblur="validateForm()">
+                    <small class="helper">We will send confirmation to this email.</small>
+                    <span class="error" id="errEmail"></span>
+
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" placeholder="8-20 letters or numbers" onfocus="validateForm()">
+                    <small class="helper">8–20 letters or digits. No spaces.</small>
+                    <span class="error" id="errUsername"></span>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="At least 10 characters">
+                    <small class="helper">Must include uppercase, lowercase, and a digit.</small>
+                    <span class="error" id="errPassword"></span>
+
+                    <label for="confirmPassword">Confirm password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Type password again">
+                    <span class="error" id="errConfirm"></span>
+                </fieldset>
+
+                <!--topic questions-->
+                <fieldset>
+                    <legend>Interest Questions</legend>
+
+                    <label for="programSelect">Which program interests you most?</label>
+                    <select id="programSelect" name="programSelect">
+                        <option value="">-- choose --</option>
+                        <option value="tutoring">After School Tutoring</option>
+                        <option value="nutrition">Nutrition & Wellness</option>
+                        <option value="training">Job Training</option>
+                    </select>
+                    <span class="error" id="errProgram"></span>
+
+                    <div>
+                        <p>Select at least one volunteering option:</p>
+                        <input type="checkbox" id="vol1" name="volOptions" value="events">
+                        <label for="vol1">Help at events</label>
+                        <input type="checkbox" id="vol2" name="volOptions" value="admin">
+                        <label for="vol2">Remote admin</label>
+                        <input type="checkbox" id="vol3" name="volOptions" value="mentoring">
+                        <label for="vol3">Mentoring</label>
+                        <span class="error" id="errVol"></span>
+                    </div>
+
+                    <p>How often do you join environmental activities?</p>
+                    <input type="radio" id="freq1" name="freq" value="weekly">
+                    <label for="freq1">Weekly</label>
+                    <input type="radio" id="freq2" name="freq" value="monthly">
+                    <label for="freq2">Monthly</label>
+                    <input type="radio" id="freq3" name="freq" value="rarely">
+                    <label for="freq3">Rarely</label>
+                    <span class="error" id="errFreq"></span>
+
+                </fieldset>
+
+                <p>
+                    <button class="btn-primary" type="submit">Join us and help the planet!</button>
+                </p>
+
+                <p><a href="index.html">Return to homepage</a></p>
+
+                <div id="successMessage" class="success" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="yearSignup"></span> Stop Climate Change</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

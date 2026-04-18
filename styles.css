@@ -1,0 +1,341 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f5f8f6;
+    color: #333;
+}
+
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url("../media/forest_bg.jpg") center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.logo {
+    max-width: 120px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* Box around hero CTAs to make Sign Up look like its own button card */
+.hero-ctas {
+    display: inline-flex;
+    gap: 10px;
+    background: rgba(255,255,255,0.95);
+    padding: 8px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    margin-top: 12px;
+    align-items: center;
+}
+.hero-ctas .btn-primary { margin: 0; }
+.hero-ctas .btn-outline {
+    background: transparent;
+    color: #2f8f56;
+    border: 2px solid #2f8f56;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+.hero-ctas .btn-outline:hover { background: rgba(47,143,86,0.06); }
+
+.btn-primary {
+    background: #2f8f56;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-primary:hover {
+    background: #246c42;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #2f8f56;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, background 0.3s;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+nav .active {
+    background: white;
+    color: #2f8f56;
+}
+
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 10px;
+    color: #2f8f56;
+}
+
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.team-photo {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.team-photo img {
+    max-width: 350px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+
+.resources li {
+    background: #e8f5ec;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+
+.contact {
+    background: #f0faf4;
+    border-left: 5px solid #2f8f56;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+
+footer {
+    text-align: center;
+    background: #2f8f56;
+    color: white;
+    padding: 10px 0;
+    margin-top: 20px;
+}
+
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 1rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.stats-table th, 
+.stats-table td {
+    padding: 12px 16px;
+    text-align: center;
+}
+
+.stats-table thead {
+    background: #007b5e;
+    color: white;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.stats-table tbody tr:nth-child(even) {
+    background: #f4f4f4;
+}
+
+.stats-table tbody tr:hover {
+    background: #dff6e6;
+    transition: background 0.3s ease;
+}
+
+
+
+.logo img {
+    display: block;
+    width: 25%;
+    height: auto;
+    transition: transform 0.25s ease;
+}
+.logo img:hover,
+.logo img:focus {
+    transform: scale(1.05) rotate(-3deg);
+}
+
+
+nav a:focus,
+.card:focus {
+    outline: 3px solid rgba(36,124,66,0.18);
+    outline-offset: 2px;
+}
+
+
+nav a:not(.active) {
+    opacity: 0.95;
+}
+
+
+
+
+
+
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(12px) scale(.995); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.hero, .card { animation: fadeInUp .5s ease both; }
+
+a:focus-visible { box-shadow: 0 0 0 4px rgba(36,124,66,0.12); }
+
+body.small-logo .logo {
+    max-width: 72px; 
+}
+body.small-logo .logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+body.small-logo .logo {
+    max-width: 48px; 
+}
+body.small-logo .logo img {
+    width: 100%;
+    height: auto;
+    display: block;
+  
+    transition: transform 0.18s ease;
+}
+body.small-logo .logo img:hover,
+body.small-logo .logo img:focus {
+    transform: scale(1.03) rotate(-2deg);
+}
+
+
+
+
+.sprite {
+    display: inline-block;
+    width: 29px;
+    height: 29px;
+    background-image: url('Media/sprite2.jpeg');
+    background-repeat: no-repeat;
+    background-size: -72px -36px;
+    overflow: hidden;
+    text-indent: -9999px; 
+    border-radius: 6px;
+    transition: transform 0.18s ease, filter 0.18s;
+}
+.icon-1 { background-position: -25 -25; }      
+.icon-2 { background-position: -25px -61; }  
+
+.sprite:hover {
+    transform: scale(1.12) rotate(-8deg);
+    filter: brightness(1.05);
+}
+
+/* Signup-specific: smaller logo and gray-friendly text */
+body.small-logo .logo { max-width: 48px; }
+body.small-logo .logo-img, body.small-logo .logo img { width: 48px; height: auto; display: block; }
+body.small-logo, body.small-logo main, body.small-logo .container { color: #4a4a4a; }
+body.small-logo h1, body.small-logo h2 { color: #2f4f4f; }
+.success { color: #0a6644; background: #eef9f3; padding: 8px 10px; border-radius: 6px; margin-top: 8px; }
+
+/* Box for signup form to separate it from page */
+.signup-box {
+    background: #ffffff;
+    padding: 18px 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    max-width: 760px;
+    margin: 18px auto;
+}
+.signup-box label { display:block; margin-top:10px; font-weight:600; }
+.signup-box input, .signup-box select { width:100%; padding:8px 10px; margin-top:6px; border:1px solid #ddd; border-radius:6px; }
+
+@media (max-width:640px) {
+    .signup-box { padding:14px; margin:12px; }
+}
+
+/* Call-to-action box on home page */
+.cta-box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 14px 40px rgba(0,0,0,0.08);
+    text-align: center;
+    margin: 22px auto;
+    max-width: 760px;
+    border-left: 6px solid #2f8f56;
+}
+.cta-box p { margin: 10px 0 14px 0; color: #3e5b57; }
+.cta-box .btn-primary { padding: 10px 18px; }
+
+/* Helper text and error styles (simple and clear) */
+.helper { display:block; font-size:0.9rem; color:#6b6b6b; margin-top:4px; }
+.error { display:block; color:#b00020; font-size:0.95rem; margin-top:6px; }
+
+/* input focus for accessibility */
+.signup-box input:focus, .signup-box select:focus, .signup-box textarea:focus {
+    outline: 3px solid rgba(47,143,86,0.14);
+    border-color: #2f8f56;
+}

@@ -1,0 +1,56 @@
+
+nav .active {
+    color: #fff;
+    background-color: #256D49;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.team-photo {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.team-photo img {
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+
+.resources ul {
+    list-style: none;
+    padding: 0;
+}
+
+.resources li {
+    margin: 8px 0;
+    background: #e6f3ec;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+.resources li a {
+    color: #256D49;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.resources li a:hover {
+    text-decoration: underline;
+}
+
+
+.contact {
+    background-color: #f2f8f5;
+    border-left: 5px solid #256D49;
+    padding: 20px;
+    border-radius: 6px;
+}
+.logo{
+    width:200px;
+    height:auto;
+    
+}
